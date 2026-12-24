@@ -214,9 +214,9 @@ Thí nghiệm thật cho câu hỏi 2 và NC4: cài đè liên tiếp **không g
 
 | # | Sản phẩm | Vị trí |
 | --- | --- | --- |
-| 1 | Mã nguồn Android Studio đầy đủ | thư mục gốc repo này (3 commit: mã nguồn → minh chứng → báo cáo & video) |
+| 1 | Mã nguồn Android Studio đầy đủ | thư mục gốc repo này (5 commit: mã nguồn → minh chứng → báo cáo & video → bản HTML tự chứa → rà soát, hoàn thiện) |
 | 2 | Báo cáo Word + PDF (bản PDF 52 trang, 27 hình, 55 bảng) | [`docs/BaoCao_LabA12_TranPhuocVinh_231A290104.docx`](docs/BaoCao_LabA12_TranPhuocVinh_231A290104.docx) · [`.pdf`](docs/BaoCao_LabA12_TranPhuocVinh_231A290104.pdf) · bản HTML tự chứa [`docs/report.html`](docs/report.html) |
-| 3 | Video demo **1 phút 31 giây (91 s ≤ 2 phút)**, có cảnh tắt hẳn app (force-stop) rồi mở lại dữ liệu vẫn còn (khoảng 0:19–0:27) | [`docs/A12_231A290104_demo.mp4`](docs/A12_231A290104_demo.mp4) |
+| 3 | Video demo **1 phút 31 giây (91 s ≤ 2 phút)**, có cảnh tắt hẳn app (force-stop) rồi mở lại dữ liệu vẫn còn (khoảng 0:13–0:20) | [`docs/A12_231A290104_demo.mp4`](docs/A12_231A290104_demo.mp4) |
 | 4 | APK bản cuối (v2) | [`docs/apk/A12_231A290104_debug.apk`](docs/apk/A12_231A290104_debug.apk) |
 | 5 | Ảnh minh chứng (28 PNG) | [`docs/screenshots/`](docs/screenshots) |
 | 6 | Kết quả SQL thô (01–08) | [`docs/sql/`](docs/sql) |

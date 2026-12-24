@@ -22,7 +22,7 @@ import java.util.Locale;
 
 public class MainActivity extends AppCompatActivity {
 
-    // TODO: thay 2201234567 bằng MSSV của bạn
+    // MSSV 231A290104: dùng làm TAG log và tên app A12_231A290104
     private static final String TAG = "A12_231A290104";
 
     // NC1: SharedPreferences lưu tên lớp mặc định
