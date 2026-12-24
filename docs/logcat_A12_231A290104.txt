@@ -1,0 +1,43 @@
+======================================================================================
+ LOGCAT - LAB A12 - TRAN PHUOC VINH - MSSV 231A290104
+ Ung dung: A12_231A290104 (vn.edu.vhu.ltdd.a12sqlite) - Android 15 / API 35 (AVD Pixel_6)
+ Nguon: adb logcat -d -v time  ->  loc cac dong co tag A12_231A290104 (D = debug, W = warning)
+======================================================================================
+12-24 00:28:03.103 D/A12_231A290104(9192): onCreate: NC1 SharedPreferences lopMacDinh='CNTT K22'
+12-24 00:28:03.129 D/A12_231A290104(9192): DbHelper.onCreate: tạo bảng lop và sinh_vien
+12-24 00:28:03.153 D/A12_231A290104(9192): napDanhSach: 3 sinh viên (JOIN lop) | tổng=3, điểm TB=8.23, đạt=3, cao nhất=9.2
+12-24 00:28:19.585 D/A12_231A290104(9192): themSinhVien OK: id=4, ma_sv='2310000001', ho_ten='Phạm Minh Anh', lop='HTTT K22', diem=8.0, email='minhanh@vhu.edu.vn'
+12-24 00:28:19.593 D/A12_231A290104(9192): NC1 SharedPreferences: lưu lop_mac_dinh='HTTT K22'
+12-24 00:28:19.607 D/A12_231A290104(9192): napDanhSach: 4 sinh viên (JOIN lop) | tổng=4, điểm TB=8.18, đạt=4, cao nhất=9.2
+12-24 00:28:30.184 D/A12_231A290104(9414): onCreate: NC1 SharedPreferences lopMacDinh='HTTT K22'
+12-24 00:28:30.197 D/A12_231A290104(9414): napDanhSach: 4 sinh viên (JOIN lop) | tổng=4, điểm TB=8.18, đạt=4, cao nhất=9.2
+12-24 00:28:38.456 D/A12_231A290104(9482): onCreate: NC1 SharedPreferences lopMacDinh='HTTT K22'
+12-24 00:28:38.467 D/A12_231A290104(9482): napDanhSach: 4 sinh viên (JOIN lop) | tổng=4, điểm TB=8.18, đạt=4, cao nhất=9.2
+12-24 00:28:47.316 W/A12_231A290104(9482): themMoi trả về -1: vi phạm ràng buộc (ma_sv='2310000001')
+12-24 00:28:47.451 W/A12_231A290104(9482): themSinhVien thất bại: id = -1 (trùng ma_sv='2310000001')
+12-24 00:28:53.456 D/A12_231A290104(9597): onCreate: NC1 SharedPreferences lopMacDinh='HTTT K22'
+12-24 00:28:53.465 D/A12_231A290104(9597): napDanhSach: 4 sinh viên (JOIN lop) | tổng=4, điểm TB=8.18, đạt=4, cao nhất=9.2
+12-24 00:29:08.752 D/A12_231A290104(9715): onCreate: NC1 SharedPreferences lopMacDinh='HTTT K22'
+12-24 00:29:08.766 D/A12_231A290104(9715): napDanhSach: 4 sinh viên (JOIN lop) | tổng=4, điểm TB=8.18, đạt=4, cao nhất=9.2
+12-24 00:29:23.865 D/A12_231A290104(9843): onCreate: NC1 SharedPreferences lopMacDinh='HTTT K22'
+12-24 00:29:23.876 D/A12_231A290104(9843): napDanhSach: 4 sinh viên (JOIN lop) | tổng=4, điểm TB=8.18, đạt=4, cao nhất=9.2
+12-24 00:29:36.428 D/A12_231A290104(9843): themSinhVien OK: id=5, ma_sv='2310000002', ho_ten='Võ Thị Bích', lop='KTPM K22', diem=4.5, email='bichvo@vhu.edu.vn'
+12-24 00:29:36.435 D/A12_231A290104(9843): NC1 SharedPreferences: lưu lop_mac_dinh='KTPM K22'
+12-24 00:29:36.473 D/A12_231A290104(9843): napDanhSach: 5 sinh viên (JOIN lop) | tổng=5, điểm TB=7.44, đạt=4, cao nhất=9.2
+12-24 00:29:40.241 D/A12_231A290104(9975): onCreate: NC1 SharedPreferences lopMacDinh='KTPM K22'
+12-24 00:29:40.255 D/A12_231A290104(9975): napDanhSach: 5 sinh viên (JOIN lop) | tổng=5, điểm TB=7.44, đạt=4, cao nhất=9.2
+12-24 00:29:52.749 D/A12_231A290104(9975): themSinhVien OK: id=6, ma_sv='2310000003', ho_ten='Đặng Quốc Bảo', lop='ATTT K22', diem=9.5, email='qbao@vhu.edu.vn'
+12-24 00:29:52.771 D/A12_231A290104(9975): NC1 SharedPreferences: lưu lop_mac_dinh='ATTT K22'
+12-24 00:29:52.810 D/A12_231A290104(9975): napDanhSach: 6 sinh viên (JOIN lop) | tổng=6, điểm TB=7.78, đạt=5, cao nhất=9.5
+12-24 00:29:56.546 D/A12_231A290104(10109): onCreate: NC1 SharedPreferences lopMacDinh='ATTT K22'
+12-24 00:29:56.556 D/A12_231A290104(10109): napDanhSach: 6 sinh viên (JOIN lop) | tổng=6, điểm TB=7.78, đạt=5, cao nhất=9.5
+12-24 00:30:09.062 D/A12_231A290104(10109): themSinhVien OK: id=7, ma_sv='2310000004', ho_ten='Hoàng Thị Diễm', lop='CNTT K22', diem=6.5, email='diemht@vhu.edu.vn'
+12-24 00:30:09.073 D/A12_231A290104(10109): NC1 SharedPreferences: lưu lop_mac_dinh='CNTT K22'
+12-24 00:30:09.119 D/A12_231A290104(10109): napDanhSach: 7 sinh viên (JOIN lop) | tổng=7, điểm TB=7.60, đạt=6, cao nhất=9.5
+12-24 00:30:12.983 D/A12_231A290104(10240): onCreate: NC1 SharedPreferences lopMacDinh='CNTT K22'
+12-24 00:30:12.992 D/A12_231A290104(10240): napDanhSach: 7 sinh viên (JOIN lop) | tổng=7, điểm TB=7.60, đạt=6, cao nhất=9.5
+12-24 00:30:25.393 D/A12_231A290104(10240): themSinhVien OK: id=8, ma_sv='2310000005', ho_ten='Bùi Văn Em', lop='HTTT K22', diem=5.0, email='embv@vhu.edu.vn'
+12-24 00:30:25.402 D/A12_231A290104(10240): NC1 SharedPreferences: lưu lop_mac_dinh='HTTT K22'
+12-24 00:30:25.453 D/A12_231A290104(10240): napDanhSach: 8 sinh viên (JOIN lop) | tổng=8, điểm TB=7.28, đạt=7, cao nhất=9.5
+12-24 00:30:35.471 D/A12_231A290104(10422): onCreate: NC1 SharedPreferences lopMacDinh='HTTT K22'
+12-24 00:30:35.481 D/A12_231A290104(10422): napDanhSach: 8 sinh viên (JOIN lop) | tổng=8, điểm TB=7.28, đạt=7, cao nhất=9.5

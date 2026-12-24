@@ -1,0 +1,14 @@
+-- 05. JOIN sinh_vien VOI lop (NANG CAO 3 - dung trong SinhVienDao.layTatCa)
+-- Lenh : SELECT sv.id, sv.ma_sv, sv.ho_ten, sv.lop_id, lp.ma_lop, lp.ten_lop, sv.diem, sv.email FROM sinh_vien sv LEFT JOIN lop lp ON sv.lop_id = lp.id ORDER BY sv.id;
+-- CSDL : /data/data/vn.edu.vhu.ltdd.a12sqlite/databases/quanlysv.db (keo ve may qua adb exec-out run-as)
+-- Cong cu: sqlite3.exe cua Android SDK platform-tools
+id  ma_sv       ho_ten          lop_id  ma_lop  ten_lop   diem  email                
+--  ----------  --------------  ------  ------  --------  ----  ---------------------
+1   2201234567  Nguyễn Văn A    1       CNTT    CNTT K22  8.5   nguyenvana@vhu.edu.vn
+2   2201234568  Trần Thị B      1       CNTT    CNTT K22  7.0   tranthib@vhu.edu.vn  
+3   2201234569  Lê Văn C        1       CNTT    CNTT K22  9.2   levanc@vhu.edu.vn    
+4   2310000001  Phạm Minh Anh   2       HTTT    HTTT K22  8.0   minhanh@vhu.edu.vn   
+5   2310000002  Võ Thị Bích     3       KTPM    KTPM K22  4.5   bichvo@vhu.edu.vn    
+6   2310000003  Đặng Quốc Bảo   4       ATTT    ATTT K22  9.5   qbao@vhu.edu.vn      
+7   2310000004  Hoàng Thị Diễm  1       CNTT    CNTT K22  6.5   diemht@vhu.edu.vn    
+8   2310000005  Bùi Văn Em      2       HTTT    HTTT K22  5.0   embv@vhu.edu.vn      

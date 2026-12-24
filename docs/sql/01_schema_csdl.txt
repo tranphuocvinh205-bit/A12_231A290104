@@ -1,0 +1,8 @@
+-- 01. CAU TRUC CSDL quanlysv.db (sqlite_master)
+-- Lenh : sqlite3 quanlysv.db ".schema"
+-- CSDL : /data/data/vn.edu.vhu.ltdd.a12sqlite/databases/quanlysv.db (keo ve may qua adb exec-out run-as)
+-- Cong cu: sqlite3.exe cua Android SDK platform-tools
+CREATE TABLE android_metadata (locale TEXT);
+CREATE TABLE lop (id INTEGER PRIMARY KEY AUTOINCREMENT, ma_lop TEXT NOT NULL UNIQUE, ten_lop TEXT NOT NULL);
+CREATE TABLE sqlite_sequence(name,seq);
+CREATE TABLE sinh_vien (id INTEGER PRIMARY KEY AUTOINCREMENT, ma_sv TEXT NOT NULL UNIQUE, ho_ten TEXT NOT NULL, lop TEXT, diem REAL DEFAULT 0, email TEXT, lop_id INTEGER REFERENCES lop(id));

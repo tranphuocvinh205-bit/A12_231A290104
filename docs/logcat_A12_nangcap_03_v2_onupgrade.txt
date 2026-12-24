@@ -1,0 +1,12 @@
+======================================================================================
+ LOGCAT - NANG CAP CSDL - BUOC 3: PHIEN BAN v2 (DB_VERSION = 2) CAI DE LEN v1.5b
+ onUpgrade(1 -> 2): ALTER TABLE them email, tao bang lop, them lop_id, gan lop_id cho du lieu cu
+ Khong DROP TABLE - 4 sinh vien cu (trong do co Pham Minh Anh them o v1) duoc giu nguyen
+ Nguon: adb logcat -d -v time, loc cac dong co tag A12_231A290104
+======================================================================================
+12-24 10:09:23.719 D/A12_231A290104(6119): onCreate: NC1 SharedPreferences lopMacDinh='CNTT K22'
+12-24 10:09:23.731 W/A12_231A290104(6119): DbHelper.onUpgrade: 1 → 2
+12-24 10:09:23.733 D/A12_231A290104(6119): onUpgrade: ALTER TABLE sinh_vien ADD COLUMN email TEXT
+12-24 10:09:23.735 D/A12_231A290104(6119): onUpgrade: tạo bảng lop + thêm cột lop_id
+12-24 10:09:23.738 D/A12_231A290104(6119): onUpgrade: đã gắn lop_id cho dữ liệu cũ, giữ nguyên các dòng
+12-24 10:09:23.766 D/A12_231A290104(6119): napDanhSach: 4 sinh viên (JOIN lop) | tổng=4, điểm TB=8.18, đạt=4, cao nhất=9.2

@@ -1,0 +1,6 @@
+-- 06. THONG KE (NANG CAO 2): COUNT / AVG / COUNT(diem>=5) / MAX
+-- Lenh : SELECT COUNT(*) AS tong, printf('%.2f', AVG(diem)) AS diem_tb, SUM(CASE WHEN diem >= 5 THEN 1 ELSE 0 END) AS dat, MAX(diem) AS cao_nhat FROM sinh_vien;
+-- CSDL : /data/data/vn.edu.vhu.ltdd.a12sqlite/databases/quanlysv.db
+tong  diem_tb  dat  cao_nhat
+----  -------  ---  --------
+8     7.28     7    9.5     

@@ -1,0 +1,4 @@
+-- 07. PHIEN BAN CSDL (DbHelper.DB_VERSION = 2)
+-- Lenh : sqlite3 quanlysv.db "PRAGMA user_version;"
+-- CSDL : /data/data/vn.edu.vhu.ltdd.a12sqlite/databases/quanlysv.db
+user_version = 2

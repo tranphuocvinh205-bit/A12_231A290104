@@ -1,0 +1,21 @@
+-- 08. CSDL SAU KHI NANG CAP v1 -> v2 (cai A12_v2_final.apk de len, KHONG xoa du lieu)
+-- CSDL : quanlysv.db sau khi mo app phien ban v2 (DB_VERSION = 2)
+
+PRAGMA user_version;
+2
+
+SELECT id, ma_sv, ho_ten, lop, diem, email, lop_id FROM sinh_vien ORDER BY id;
+id  ma_sv       ho_ten         lop       diem  email  lop_id
+--  ----------  -------------  --------  ----  -----  ------
+1   2201234567  Nguyễn Văn A   CNTT K22  8.5          1     
+2   2201234568  Trần Thị B     CNTT K22  7.0          1     
+3   2201234569  Lê Văn C       CNTT K22  9.2          1     
+4   2310000001  Phạm Minh Anh  HTTT K22  8.0          2     
+
+SELECT * FROM lop;
+id  ma_lop  ten_lop 
+--  ------  --------
+1   CNTT    CNTT K22
+2   HTTT    HTTT K22
+3   KTPM    KTPM K22
+4   ATTT    ATTT K22

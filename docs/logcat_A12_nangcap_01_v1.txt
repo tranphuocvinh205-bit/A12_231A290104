@@ -1,0 +1,9 @@
+======================================================================================
+ LOGCAT - NANG CAP CSDL - BUOC 1: PHIEN BAN v1 (DB_VERSION = 1)
+ Ung dung: A12_231A290104 (A12_v1.apk) - bang sinh_vien chi co 5 cot: id, ma_sv, ho_ten, lop, diem
+ Nguon: adb logcat -d -v time, loc cac dong co tag A12_231A290104
+======================================================================================
+12-24 06:35:29.692 D/A12_231A290104(2649): DbHelper.onCreate (v1): tạo bảng sinh_vien
+12-24 06:35:29.709 D/A12_231A290104(2649): napDanhSach (v1): 3 sinh viên
+12-24 06:36:00.588 D/A12_231A290104(2649): themSinhVien (v1) OK: id=4, ma_sv='2310000001', ho_ten='Phạm Minh Anh'
+12-24 06:36:00.670 D/A12_231A290104(2649): napDanhSach (v1): 4 sinh viên

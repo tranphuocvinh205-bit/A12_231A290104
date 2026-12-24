@@ -1,0 +1,47 @@
+======================================================================================
+ LOGCAT - NANG CAP CSDL - BUOC 2: PHIEN BAN v1.5b LOI (DB_VERSION van = 1)
+ Code da them cot email / bang lop / lop_id nhung QUEN tang DB_VERSION -> onUpgrade khong chay
+ Mo app tren CSDL v1 (chua co cot email) -> SQLiteException: no such column: sv.email -> FATAL EXCEPTION
+ Nguon: adb logcat -d -v time, PID 5972 (SQLiteLog + AndroidRuntime + A12_231A290104)
+======================================================================================
+12-24 10:08:48.182 D/A12_231A290104(5972): onCreate: NC1 SharedPreferences lopMacDinh='CNTT K22'
+12-24 10:08:48.191 E/SQLiteLog(5972): (1) no such column: sv.email in "SELECT sv.id AS id, sv.ma_sv AS ma_sv, sv.ho_ten AS ho_ten, sv.lop AS lop, sv.diem AS diem, sv.email AS email, sv.lop_id AS lop_id, sv.lop AS ten_lop FROM sinh_vien sv ORDER BY sv.
+12-24 10:08:48.193 D/AndroidRuntime(5972): Shutting down VM
+12-24 10:08:48.196 E/AndroidRuntime(5972): FATAL EXCEPTION: main
+12-24 10:08:48.196 E/AndroidRuntime(5972): Process: vn.edu.vhu.ltdd.a12sqlite, PID: 5972
+12-24 10:08:48.196 E/AndroidRuntime(5972): java.lang.RuntimeException: Unable to start activity ComponentInfo{vn.edu.vhu.ltdd.a12sqlite/vn.edu.vhu.ltdd.a12sqlite.MainActivity}: android.database.sqlite.SQLiteException: no such column: sv.email (code 1 SQLITE_ERROR): , while compiling: SELECT sv.id AS id, sv.ma_sv AS ma_sv, sv.ho_ten AS ho_ten, sv.lop AS lop, sv.diem AS diem, sv.email AS email, sv.lop_id AS lop_id, sv.lop AS ten_lop FROM sinh_vien sv ORDER BY sv.ho_ten ASC, sv.id ASC
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4048)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4235)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:112)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.os.Looper.loopOnce(Looper.java:232)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.os.Looper.loop(Looper.java:317)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at java.lang.reflect.Method.invoke(Native Method)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-24 10:08:48.196 E/AndroidRuntime(5972): Caused by: android.database.sqlite.SQLiteException: no such column: sv.email (code 1 SQLITE_ERROR): , while compiling: SELECT sv.id AS id, sv.ma_sv AS ma_sv, sv.ho_ten AS ho_ten, sv.lop AS lop, sv.diem AS diem, sv.email AS email, sv.lop_id AS lop_id, sv.lop AS ten_lop FROM sinh_vien sv ORDER BY sv.ho_ten ASC, sv.id ASC
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteConnection.-$$Nest$smnativePrepareStatement(Unknown Source:0)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteConnection$PreparedStatementCache.createStatement(SQLiteConnection.java:1562)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatementLI(SQLiteConnection.java:1098)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1126)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:686)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:614)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteProgram.<init>(SQLiteProgram.java:62)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteQuery.<init>(SQLiteQuery.java:37)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteDirectCursorDriver.query(SQLiteDirectCursorDriver.java:46)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteDatabase.rawQueryWithFactory(SQLiteDatabase.java:1823)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.database.sqlite.SQLiteDatabase.rawQuery(SQLiteDatabase.java:1755)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at vn.edu.vhu.ltdd.a12sqlite.SinhVienDao.layTatCa(SinhVienDao.java:119)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at vn.edu.vhu.ltdd.a12sqlite.MainActivity.napDanhSach(MainActivity.java:84)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at vn.edu.vhu.ltdd.a12sqlite.MainActivity.onCreate(MainActivity.java:76)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.Activity.performCreate(Activity.java:9002)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.Activity.performCreate(Activity.java:8980)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1526)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4030)
+12-24 10:08:48.196 E/AndroidRuntime(5972): 	... 13 more

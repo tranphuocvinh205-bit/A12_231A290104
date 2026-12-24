@@ -1,0 +1,11 @@
+-- 03. CAU HOI PHAN TICH 3: sinh vien co diem >= 8
+-- Lenh : SELECT * FROM sinh_vien WHERE diem >= 8;
+-- CSDL : /data/data/vn.edu.vhu.ltdd.a12sqlite/databases/quanlysv.db (keo ve may qua adb exec-out run-as)
+-- Cong cu: sqlite3.exe cua Android SDK platform-tools
+
+id  ma_sv       ho_ten         lop       diem  email                  lop_id
+--  ----------  -------------  --------  ----  ---------------------  ------
+1   2201234567  Nguyễn Văn A   CNTT K22  8.5   nguyenvana@vhu.edu.vn  1     
+3   2201234569  Lê Văn C       CNTT K22  9.2   levanc@vhu.edu.vn      1     
+4   2310000001  Phạm Minh Anh  HTTT K22  8.0   minhanh@vhu.edu.vn     2     
+6   2310000003  Đặng Quốc Bảo  ATTT K22  9.5   qbao@vhu.edu.vn        4     

@@ -1,0 +1,10 @@
+-- 04. BANG lop (NANG CAO 3)
+-- Lenh : SELECT * FROM lop;
+-- CSDL : /data/data/vn.edu.vhu.ltdd.a12sqlite/databases/quanlysv.db (keo ve may qua adb exec-out run-as)
+-- Cong cu: sqlite3.exe cua Android SDK platform-tools
+id  ma_lop  ten_lop 
+--  ------  --------
+1   CNTT    CNTT K22
+2   HTTT    HTTT K22
+3   KTPM    KTPM K22
+4   ATTT    ATTT K22
